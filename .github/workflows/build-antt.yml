@@ -27,8 +27,14 @@ jobs:
       - name: Smoke-check the checker on a scratch proof
         working-directory: rattle/antt
         run: |
-          mkdir -p /tmp/scratch
-          printf '{"name": "scratch", "src": "."}' > /tmp/scratch/antt-project.json
-          printf 'total : 7 + 8 + 9 ≡ 24\ntotal = refl\n' > /tmp/scratch/Lib.antt
-          ./target/release/antt check /tmp/scratch/Lib.antt || true
           ls -lh target/release/antt target/release/antt-core
+          mkdir -p scratch
+          printf '%s\n' '{"name": "scratch", "src": ".", "mounts": {"std": "../lib"}}' > scratch/antt-project.json
+          cat > scratch/Lib.antt <<'EOF'
+          from std.Nat use ◌+◌
+          from std.Path use refl, ◌≡◌
+
+          total : 7 + 8 + 9 ≡ 24
+          total = refl
+          EOF
+          ./target/release/antt check scratch/Lib.antt
