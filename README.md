@@ -1,5 +1,7 @@
 # Rattle Examples
 
+[![Stars](https://img.shields.io/github/stars/problemsolver-web/rattle-examples)](https://github.com/problemsolver-web/rattle-examples/stargazers)
+
 Learning [Rattle](https://github.com/anthropics/rattle) — Anthropic's Rust-like,
 dependently-typed language for formally verified programs — in public, one
 small proved program at a time.
@@ -50,4 +52,4 @@ and the [AnTT primer](https://github.com/anthropics/rattle/blob/main/antt/docs/p
 - Rattle: https://github.com/anthropics/rattle
 - My other work: [DevDeck](https://github.com/problemsolver-web/devdeck) ·
   [Dream Agent](https://github.com/problemsolver-web/dream-agent)
-- X: [@Palash_67](https://x.com/Palash_67)
+- X: [@_sai_mum_](https://x.com/_sai_mum_)
